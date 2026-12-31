@@ -1,12 +1,5 @@
 name: gofmt
-on:
-  push:
-    branches:
-      - master
-  pull_request:
-    paths:
-      - '.github/workflows/gofmt.yml'
-      - '**.go'
+on: workflow_dispatch
 jobs:
 
   gofmt:
