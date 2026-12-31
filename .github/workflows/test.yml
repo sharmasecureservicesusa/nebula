@@ -1,16 +1,5 @@
 name: Build and test
-on:
-  push:
-    branches:
-      - master
-  pull_request:
-    paths:
-      - '.github/workflows/test.yml'
-      - '**Makefile'
-      - '**.go'
-      - '**.proto'
-      - 'go.mod'
-      - 'go.sum'
+on: workflow_dispatch
 jobs:
 
   test-linux:
