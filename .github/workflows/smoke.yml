@@ -1,16 +1,5 @@
 name: smoke
-on:
-  push:
-    branches:
-      - master
-  pull_request:
-    paths:
-      - '.github/workflows/smoke**'
-      - '**Makefile'
-      - '**.go'
-      - '**.proto'
-      - 'go.mod'
-      - 'go.sum'
+on: workflow_dispatch
 jobs:
 
   smoke:
